@@ -21,7 +21,7 @@ provider "aws" {
 
 resource "aws_instance" "demo" {
   ami           = "ami-0b4c7755cdf0d9219"
-  instance_type = "t4.micro"
+  instance_type = "t3.micro"
 
   tags = {
     Name        = "terraform-demo"
